@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>후추 Office · AI 비서실 현황판</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="한상희 님의 수익화 채널 현황판 — 블로그·크몽·스마트스토어·LINE·텐핑·B2B">
+<meta name="theme-color" content="#F6F3EC">
+<meta name="color-scheme" content="light">
+
+<!-- 아이폰 '홈 화면에 추가' → 앱처럼 실행 -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="후추 Office">
+<meta name="application-name" content="후추 Office">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+
+<link rel="preload" as="image" href="assets/huchu-office.jpg">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="frame">
+
+  <header class="topbar">
+    <div class="brand">
+      <img class="brand__mark" src="assets/icon-192.png" alt="" width="40" height="40">
+      <div class="brand__text">
+        <h1 id="officeName">후추 Office</h1>
+        <p id="ownerLine">한상희 님의 AI 비서실</p>
+      </div>
+    </div>
+    <p class="live" aria-label="실시간 현황">
+      <span class="live__dot" aria-hidden="true"></span>
+      <span id="liveText">LIVE · 12.01</span>
+    </p>
+  </header>
+
+  <main>
+
+    <!-- 홈 -->
+    <section class="view is-active" id="view-home" aria-labelledby="homeLabel">
+      <h2 class="visually-hidden" id="homeLabel">오늘의 현황</h2>
+
+      <figure class="hero">
+        <!-- 배너는 용량이 작은 jpg를 쓰고, 지원이 안 되면 png 원본으로 떨어집니다 -->
+        <picture id="heroPicture">
+          <source id="heroSource" srcset="assets/huchu-office.jpg" type="image/jpeg">
+          <img id="heroImage" src="assets/huchu-office.png"
+               alt="따뜻한 햇살이 드는 책상에서 노트북으로 일하는 후추" width="1400" height="1120">
+        </picture>
+        <figcaption class="bubble">
+          <span class="bubble__who"><i aria-hidden="true"></i><span id="bubbleSpeaker">후추</span></span>
+          <strong id="bubbleText">오늘의 현황을 불러오는 중이에요</strong>
+        </figcaption>
+      </figure>
+      <p class="hero-note" id="heroNote"><i aria-hidden="true"></i><span>오늘 첫 점검 10:00 · 스마트스토어·크몽·LINE</span></p>
+
+      <ul class="metrics" id="metrics" aria-label="요약 지표"></ul>
+
+      <div class="section-head">
+        <h2>채널 현황</h2>
+        <p>카드를 누르면 상세</p>
+      </div>
+
+      <div class="grid" id="channelGrid"></div>
+
+      <p class="sync">
+        <span id="syncText">status.json 불러오는 중…</span>
+        <button id="reloadBtn" type="button">새로고침</button>
+      </p>
+    </section>
+
+    <!-- 일정 -->
+    <section class="view" id="view-plan" aria-labelledby="planLabel" hidden>
+      <div class="section-head">
+        <h2 id="planLabel">오늘 일정</h2>
+        <p id="planDate">12월 1일 화요일</p>
+      </div>
+      <ol class="timeline" id="timeline"></ol>
+
+      <div class="section-head section-head--sub">
+        <h2>이번 주</h2>
+        <p>한 번만 도는 일</p>
+      </div>
+      <ul class="upcoming" id="upcoming"></ul>
+    </section>
+
+    <!-- 체크 -->
+    <section class="view" id="view-check" aria-labelledby="checkLabel" hidden>
+      <div class="section-head">
+        <h2 id="checkLabel">결정해 주세요</h2>
+        <p id="checkCount"></p>
+      </div>
+      <ul class="checks" id="checks"></ul>
+      <p class="checks__note">제가 알아서 할 수 있는 건 이미 하고 있어요. 여기 남은 건 상희 님 손이 필요한 것만 골랐습니다.</p>
+    </section>
+
+  </main>
+
+  <nav class="tabbar" aria-label="화면 이동">
+    <button type="button" class="tab is-active" data-view="home" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.6 12 4l8 6.6V19a1 1 0 0 1-1 1h-4.5v-5.2h-5V20H5a1 1 0 0 1-1-1z"/></svg>
+      <span>홈</span>
+    </button>
+    <button type="button" class="tab" data-view="plan">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3.5v4M16 3.5v4"/></svg>
+      <span>일정</span>
+    </button>
+    <button type="button" class="tab" data-view="check">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.3l2.5 2.5 4.9-5.4"/></svg>
+      <span>체크</span>
+    </button>
+  </nav>
+
+</div>
+
+<!-- 상세 바텀시트 -->
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet__scrim" data-close="1"></div>
+  <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet__handle" aria-hidden="true"></div>
+    <div class="sheet__body" id="sheetBody"></div>
+  </div>
+</div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
