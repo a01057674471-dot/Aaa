@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>こころの余白 ｜ 日々に寄り添うことば</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="気をつかいすぎた日も、うまく笑えない日も。聖書のことばと、日々の小さな物語を。YouTube・LINEスタンプ・LINE公式アカウント・福音の動画ダウンロードへのリンク。">
+<meta name="theme-color" content="#FAF6EE">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="こころの余白">
+<meta property="og:title" content="こころの余白 ｜ 日々に寄り添うことば">
+<meta property="og:description" content="気をつかいすぎた日も、うまく笑えない日も。聖書のことばと、日々の小さな物語を。">
+<meta property="og:url" content="https://a01057674471-dot.github.io/Aaa/kokoro/">
+<meta property="og:image" content="https://a01057674471-dot.github.io/Aaa/kokoro/avatar.png">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="avatar.png">
+<link rel="apple-touch-icon" href="avatar.png">
+<link rel="preload" as="image" href="avatar.png">
+
+<style>
+  :root{
+    --paper:      #FAF6EE;
+    --card:       #FFFFFF;
+    --ink:        #443A32;
+    --ink-soft:   #7E6E5F;
+    --gold-line:  #EDDFC6;
+    --gold:       #B07C24;
+
+    --yt:         #D8453E;
+    --line-green: #14A45C;
+    --sky:        #EBF3FA;
+
+    --serif: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "YuMincho",
+             "Noto Serif JP", "Noto Serif CJK JP", "Noto Serif CJK KR", serif;
+    --sans:  "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "YuGothic",
+             "Noto Sans JP", "Noto Sans CJK JP", "Noto Sans CJK KR", system-ui, -apple-system, sans-serif;
+  }
+
+  *, *::before, *::after{ box-sizing: border-box; }
+
+  html{
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    background: var(--paper);
+  }
+
+  body{
+    margin: 0;
+    min-height: 100dvh;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-feature-settings: "palt" 1;
+    background-color: var(--paper);
+    background-image:
+      radial-gradient(115% 48% at 50% -6%,  #FFFCF3 0%, rgba(255,252,243,0) 62%),
+      radial-gradient(95% 40% at 50% 106%, #EFE5D2 0%, rgba(239,229,210,0) 60%),
+      linear-gradient(180deg, #FBF7EF 0%, #F8F2E6 48%, #F4ECDD 100%);
+    background-attachment: fixed;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* 紙の繊維のような、ごく弱い粒状感 */
+  body::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: .05;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.86' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .page{
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 420px;
+    min-height: 100dvh;
+    margin: 0 auto;
+    padding: clamp(22px, 5.2vh, 40px) 20px calc(20px + env(safe-area-inset-bottom));
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ── 名前まわり（コンパクト） ─────────────── */
+  .head{ text-align: center; }
+
+  .avatar{
+    width: 78px;
+    height: 78px;
+    margin: 0 auto;
+    padding: 4px;
+    border-radius: 50%;
+    background: linear-gradient(150deg, #FFFDF7 0%, #F6ECDB 62%, #EFE1CB 100%);
+    border: 1px solid rgba(122, 102, 80, .18);
+    box-shadow:
+      0 10px 22px -12px rgba(94, 72, 48, .55),
+      0 1px 0 rgba(255, 255, 255, .9) inset;
+  }
+
+  .avatar img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .title{
+    margin: 13px 0 0;
+    font-family: var(--serif);
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: .14em;
+    text-indent: .14em;
+    color: #40362E;
+  }
+
+  .subtitle{
+    margin: 7px 0 0;
+    font-family: var(--serif);
+    font-size: 10.5px;
+    letter-spacing: .26em;
+    text-indent: .26em;
+    color: #9A8772;
+  }
+
+  .greeting{
+    margin: 11px auto 0;
+    max-width: 20em;
+    font-family: var(--serif);
+    font-size: 11.8px;
+    line-height: 1.95;
+    letter-spacing: .03em;
+    color: var(--ink-soft);
+  }
+
+  .greeting span{ display: block; }
+
+  /* ── 飾り罫 ───────────────────────────────── */
+  .rule{
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 16px 2px 14px;
+    color: #CBB99F;
+  }
+
+  .rule::before,
+  .rule::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(150,130,109,.02), rgba(150,130,109,.3), rgba(150,130,109,.02));
+  }
+
+  .rule svg{ width: 14px; height: 14px; flex: none; }
+
+  /* ── リンクカード ─────────────────────────── */
+  .links{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .link{
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-height: 62px;
+    padding: 10px 12px 10px 10px;
+    border-radius: 16px;
+    border: 1px solid var(--gold-line);
+    background: var(--card);
+    box-shadow:
+      0 1px 0 rgba(255, 255, 255, .9) inset,
+      0 2px 3px rgba(94, 72, 48, .035),
+      0 12px 22px -16px rgba(94, 72, 48, .5);
+    text-decoration: none;
+    color: inherit;
+    transition: transform .16s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+
+  @media (hover: hover){
+    .link:hover{
+      transform: translateY(-2px);
+      border-color: #E4D0AF;
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, .9) inset,
+        0 3px 6px rgba(94, 72, 48, .05),
+        0 18px 26px -18px rgba(94, 72, 48, .55);
+    }
+  }
+
+  .link:active{
+    transform: scale(.983);
+    border-color: #E7D5B7;
+    box-shadow:
+      0 1px 4px rgba(94, 72, 48, .08) inset,
+      0 2px 4px rgba(94, 72, 48, .04);
+  }
+
+  .link:focus-visible{
+    outline: 2px solid rgba(150, 118, 82, .6);
+    outline-offset: 3px;
+  }
+
+  .link__icon{
+    flex: none;
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    border: 1px solid transparent;
+  }
+
+  .link__icon svg{ width: 22px; height: 22px; display: block; }
+
+  /* ブランドの色は、紙になじむよう少しだけ落として使う */
+  .link--yt .link__icon{
+    color: var(--yt);
+    background: linear-gradient(155deg, #FFF2EF 0%, #FFE5E0 100%);
+    border-color: rgba(216, 69, 62, .16);
+  }
+
+  .link--stamp .link__icon{
+    color: #17A85E;
+    background: linear-gradient(155deg, #F0FCF4 0%, #DFF6E8 100%);
+    border-color: rgba(23, 168, 94, .18);
+  }
+
+  .link--line .link__icon{
+    color: #0E9C55;
+    background: linear-gradient(155deg, #EFFAF7 0%, #DDF2EC 100%);
+    border-color: rgba(14, 156, 85, .16);
+  }
+
+  .link--free .link__icon{
+    color: var(--gold);
+    background: linear-gradient(155deg, var(--sky) 0%, #E3EFF8 100%);
+    border-color: rgba(120, 160, 190, .22);
+  }
+
+  .link__body{
+    flex: 1;
+    min-width: 0;
+  }
+
+  .link__row{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .link__title{
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: .01em;
+    color: #3F362E;
+  }
+
+  .link__sub{
+    display: block;
+    margin-top: 2px;
+    font-size: 10.5px;
+    font-weight: 400;
+    line-height: 1.55;
+    letter-spacing: .01em;
+    color: #8B7A68;
+  }
+
+  .badge{
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 6px 3px;
+    border-radius: 999px;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: .09em;
+    white-space: nowrap;
+  }
+
+  .badge--new{
+    color: #D2453B;
+    background: #FDEDE9;
+    border: 1px solid rgba(210, 69, 59, .22);
+  }
+
+  .badge--free{
+    color: #96681A;
+    background: #FCF2DB;
+    border: 1px solid rgba(181, 134, 44, .3);
+  }
+
+  .link__arrow{
+    flex: none;
+    color: #C6B49C;
+    transition: transform .18s ease, color .18s ease;
+  }
+
+  .link__arrow svg{ width: 15px; height: 15px; display: block; }
+
+  @media (hover: hover){
+    .link:hover .link__arrow{ transform: translateX(3px); color: #A28C71; }
+  }
+
+  /* ── 足もと ───────────────────────────────── */
+  .foot{
+    margin-top: auto;
+    padding-top: 22px;
+    text-align: center;
+  }
+
+  .ig{
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(122, 102, 80, .13);
+    background: rgba(255, 255, 255, .55);
+    font-size: 12px;
+    letter-spacing: .04em;
+    color: #6E5C4C;
+    text-decoration: none;
+    transition: background-color .18s ease, border-color .18s ease, transform .16s ease;
+  }
+
+  .ig svg{ width: 15px; height: 15px; display: block; color: #A98E6F; }
+
+  @media (hover: hover){
+    .ig:hover{ background: #fff; border-color: rgba(122, 102, 80, .22); }
+  }
+
+  .ig:active{ transform: scale(.98); }
+
+  .ig:focus-visible{
+    outline: 2px solid rgba(150, 118, 82, .6);
+    outline-offset: 3px;
+  }
+
+  .copyright{
+    margin: 14px 0 0;
+    font-family: var(--serif);
+    font-size: 9.5px;
+    letter-spacing: .22em;
+    text-indent: .22em;
+    color: #B8A791;
+  }
+
+  /* ── そっと現れる ─────────────────────────── */
+  @keyframes rise{
+    from{ opacity: 0; transform: translateY(8px); }
+    to  { opacity: 1; transform: none; }
+  }
+
+  .head, .rule, .links li, .foot{
+    animation: rise .7s cubic-bezier(.22, .61, .36, 1) both;
+  }
+
+  .head          { animation-delay: .02s; }
+  .rule          { animation-delay: .1s; }
+  .links li:nth-child(1){ animation-delay: .14s; }
+  .links li:nth-child(2){ animation-delay: .19s; }
+  .links li:nth-child(3){ animation-delay: .24s; }
+  .links li:nth-child(4){ animation-delay: .29s; }
+  .foot          { animation-delay: .36s; }
+
+  @media (prefers-reduced-motion: reduce){
+    *, *::before, *::after{
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+
+  /* 画面が低いときは、さらに詰める */
+  @media (max-height: 680px){
+    .page{ padding-top: 18px; }
+    .avatar{ width: 66px; height: 66px; }
+    .title{ margin-top: 10px; font-size: 21px; }
+    .greeting{ margin-top: 8px; line-height: 1.8; }
+    .rule{ margin: 12px 2px 11px; }
+    .links{ gap: 8px; }
+    .link{ min-height: 58px; padding-top: 8px; padding-bottom: 8px; }
+    .foot{ padding-top: 16px; }
+  }
+
+  @media (min-width: 480px){
+    .page{ max-width: 440px; }
+    .title{ font-size: 25px; }
+    .avatar{ width: 86px; height: 86px; }
+  }
+</style>
+</head>
+<body>
+
+<main class="page">
+
+  <header class="head">
+    <div class="avatar">
+      <img src="avatar.png" width="78" height="78"
+           alt="こころの余白 — 陽ざしの入る窓のイラスト">
+    </div>
+
+    <h1 class="title">こころの余白</h1>
+    <p class="subtitle">日々に寄り添うことば</p>
+
+    <p class="greeting">
+      <span>気をつかいすぎた日も、うまく笑えない日も。</span>
+      <span>聖書のことばと、日々の小さな物語を。</span>
+    </p>
+  </header>
+
+  <div class="rule" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"
+         stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 20.6V9.6"/>
+      <path d="M12 13.2c-3.1.2-5-1.5-5.2-4.4 3-.3 5 1.3 5.2 4.4Z"/>
+      <path d="M12 10.6c.2-2.7 1.9-4.2 4.6-4.2 0 2.6-1.6 4-4.6 4.2Z"/>
+    </svg>
+  </div>
+
+  <ul class="links">
+
+    <!-- YouTube チャンネル -->
+    <li>
+      <a class="link link--yt" href="https://www.youtube.com/@kokoronoyohaku.kotoba"
+         target="_blank" rel="noopener">
+        <span class="link__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+               stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.4" y="5.2" width="19.2" height="13.6" rx="4"/>
+            <path d="M10.4 9.1 15.3 12l-4.9 2.9V9.1Z" fill="currentColor" stroke="none"/>
+          </svg>
+        </span>
+        <span class="link__body">
+          <span class="link__row">
+            <span class="link__title">YouTube チャンネル</span>
+          </span>
+          <span class="link__sub">こころの余白｜聖書のことばと小さな物語</span>
+        </span>
+        <span class="link__arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+               stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6 15.5 12l-6 6"/></svg>
+        </span>
+      </a>
+    </li>
+
+    <!-- LINE スタンプ -->
+    <li>
+      <a class="link link--stamp" href="https://line.me/S/shop/sticker/author/6864410"
+         target="_blank" rel="noopener">
+        <span class="link__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+               stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3.3" y="3.3" width="17.4" height="17.4" rx="5.3"/>
+            <path d="M9 9.3h.01M15 9.3h.01" stroke-width="2.1"/>
+            <path d="M8.8 13.3c.7 1.1 1.8 1.7 3.2 1.7s2.5-.6 3.2-1.7"/>
+          </svg>
+        </span>
+        <span class="link__body">
+          <span class="link__row">
+            <span class="link__title">LINE スタンプ</span>
+            <span class="badge badge--new">NEW</span>
+          </span>
+          <span class="link__sub">日常で使えるやさしいスタンプ 5種販売中</span>
+        </span>
+        <span class="link__arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+               stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6 15.5 12l-6 6"/></svg>
+        </span>
+      </a>
+    </li>
+
+    <!-- LINE 公式アカウント -->
+    <li>
+      <a class="link link--line" href="https://line.me/R/ti/p/@957qynnh"
+         target="_blank" rel="noopener">
+        <span class="link__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 4.1c-4.7 0-8.5 3.1-8.5 6.9 0 3.4 2.9 6.3 6.8 6.9l-.6 2.4 3.2-2.2c.4.06.8.09 1.2.09 4.7 0 8.5-3.1 8.5-6.9S16.7 4.1 12 4.1Z"/>
+            <path d="M12 8.3v5.2M9.4 10.9h5.2" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <span class="link__body">
+          <span class="link__row">
+            <span class="link__title">LINE 公式アカウント</span>
+          </span>
+          <span class="link__sub">お友だち追加・最新のお知らせ</span>
+        </span>
+        <span class="link__arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+               stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6 15.5 12l-6 6"/></svg>
+        </span>
+      </a>
+    </li>
+
+    <!-- 福音の動画 無料ダウンロード
+         Google Drive フルURL（2026-12-01 上희 님께受領） -->
+    <li>
+      <a class="link link--free" id="driveLink"
+         href="https://drive.google.com/file/d/13ei7jbrrj1Poc-25bnb_rS3faE6x1M49/view?usp=drivesdk"
+         target="_blank" rel="noopener">
+        <span class="link__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3.6v9.8"/>
+            <path d="M8 9.6 12 13.6l4-4"/>
+            <path d="M4.6 15.3v2.8c0 1.1.9 2 2 2h10.8c1.1 0 2-.9 2-2v-2.8"/>
+          </svg>
+        </span>
+        <span class="link__body">
+          <span class="link__row">
+            <span class="link__title">福音の動画 無料ダウンロード</span>
+            <span class="badge badge--free">FREE</span>
+          </span>
+          <span class="link__sub">どなたでも自由にご活用いただけます</span>
+        </span>
+        <span class="link__arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+               stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6 15.5 12l-6 6"/></svg>
+        </span>
+      </a>
+    </li>
+
+  </ul>
+
+  <footer class="foot">
+    <a class="ig" href="https://www.instagram.com/kokoronyohaku"
+       target="_blank" rel="noopener" aria-label="Instagram @kokoronyohaku">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3.6" y="3.6" width="16.8" height="16.8" rx="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M17 7.1h.01" stroke-width="2.2"/>
+      </svg>
+      <span>@kokoronyohaku</span>
+    </a>
+
+    <p class="copyright">© こころの余白</p>
+  </footer>
+
+</main>
+
+</body>
+</html>
