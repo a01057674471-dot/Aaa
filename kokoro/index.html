@@ -14,12 +14,11 @@
 <meta property="og:title" content="こころの余白 ｜ 日々に寄り添うことば">
 <meta property="og:description" content="気をつかいすぎた日も、うまく笑えない日も。聖書のことばと、日々の小さな物語を。">
 <meta property="og:url" content="https://a01057674471-dot.github.io/Aaa/kokoro/">
-<meta property="og:image" content="https://a01057674471-dot.github.io/Aaa/kokoro/avatar.png">
+<meta property="og:image" content="https://a01057674471-dot.github.io/Aaa/kokoro/avatar.jpg">
 <meta name="twitter:card" content="summary">
 
-<link rel="icon" href="avatar.png">
-<link rel="apple-touch-icon" href="avatar.png">
-<link rel="preload" as="image" href="avatar.png">
+<link rel="icon" type="image/png" sizes="180x180" href="apple-touch-icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 
 <style>
   :root{
@@ -113,6 +112,8 @@
     border-radius: 50%;
     object-fit: cover;
   }
+
+  .avatar picture{ display: block; width: 100%; height: 100%; }
 
   .title{
     margin: 13px 0 0;
@@ -428,8 +429,11 @@
 
   <header class="head">
     <div class="avatar">
-      <img src="avatar.png" width="78" height="78"
-           alt="こころの余白 — 陽ざしの入る窓のイラスト">
+      <picture>
+        <source srcset="avatar.webp" type="image/webp">
+        <img src="avatar.jpg" width="78" height="78" decoding="async"
+             alt="こころの余白 — 陽ざしの入る窓のイラスト">
+      </picture>
     </div>
 
     <h1 class="title">こころの余白</h1>
@@ -527,10 +531,10 @@
     </li>
 
     <!-- 福音の動画 無料ダウンロード
-         Google Drive フルURL（2026-12-01 上희 님께受領） -->
+         Google Drive フルURL（2026-12-01 上희 님께 받은 최신 주소 / 교체 완료） -->
     <li>
       <a class="link link--free" id="driveLink"
-         href="https://drive.google.com/file/d/13ei7jbrrj1Poc-25bnb_rS3faE6x1M49/view?usp=drivesdk"
+         href="https://drive.google.com/file/d/19D1ESnO-xxwSeJu5JqSWnnTA75s-bn1p/view?usp=drivesdk"
          target="_blank" rel="noopener">
         <span class="link__icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
