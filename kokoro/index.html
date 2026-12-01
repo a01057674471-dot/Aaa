@@ -82,6 +82,7 @@
     z-index: 1;
     width: 100%;
     max-width: 420px;
+    min-height: 100vh;
     min-height: 100dvh;
     margin: 0 auto;
     padding: clamp(22px, 5.2vh, 40px) 20px calc(20px + env(safe-area-inset-bottom));
@@ -150,8 +151,8 @@
     display: flex;
     align-items: center;
     gap: 11px;
-    margin: 16px 2px 14px;
-    color: #CBB99F;
+    margin: 16px 2px 15px;
+    color: #C2AC8D;
   }
 
   .rule::before,
@@ -162,7 +163,7 @@
     background: linear-gradient(90deg, rgba(150,130,109,.02), rgba(150,130,109,.3), rgba(150,130,109,.02));
   }
 
-  .rule svg{ width: 14px; height: 14px; flex: none; }
+  .rule svg{ width: 17px; height: 17px; flex: none; }
 
   /* ── リンクカード ─────────────────────────── */
   .links{
@@ -179,7 +180,7 @@
     display: flex;
     align-items: center;
     gap: 11px;
-    min-height: 62px;
+    min-height: 64px;
     padding: 10px 12px 10px 10px;
     border-radius: 16px;
     border: 1px solid var(--gold-line);
@@ -277,7 +278,7 @@
   .link__sub{
     display: block;
     margin-top: 2px;
-    font-size: 10.5px;
+    font-size: 10.8px;
     font-weight: 400;
     line-height: 1.55;
     letter-spacing: .01em;
@@ -311,7 +312,7 @@
 
   .link__arrow{
     flex: none;
-    color: #C6B49C;
+    color: #BA9F74;
     transition: transform .18s ease, color .18s ease;
   }
 
