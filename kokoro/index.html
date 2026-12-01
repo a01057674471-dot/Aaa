@@ -163,7 +163,7 @@
     background: linear-gradient(90deg, rgba(150,130,109,.02), rgba(150,130,109,.3), rgba(150,130,109,.02));
   }
 
-  .rule svg{ width: 17px; height: 17px; flex: none; }
+  .rule svg{ width: 18px; height: 18px; flex: none; color: #B79C77; }
 
   /* ── リンクカード ─────────────────────────── */
   .links{
@@ -179,7 +179,7 @@
     position: relative;
     display: flex;
     align-items: center;
-    gap: 11px;
+    gap: 10px;
     min-height: 64px;
     padding: 10px 12px 10px 10px;
     border-radius: 16px;
@@ -220,8 +220,8 @@
 
   .link__icon{
     flex: none;
-    width: 42px;
-    height: 42px;
+    width: 40px;
+    height: 40px;
     display: grid;
     place-items: center;
     border-radius: 13px;
@@ -263,15 +263,17 @@
   .link__row{
     display: flex;
     align-items: center;
-    gap: 6px;
-    flex-wrap: wrap;
+    gap: 5px;
+    flex-wrap: nowrap;
+    min-width: 0;
   }
 
   .link__title{
-    font-size: 14.5px;
+    font-size: 14px;
     font-weight: 600;
     line-height: 1.35;
-    letter-spacing: .01em;
+    letter-spacing: 0;
+    white-space: nowrap;
     color: #3F362E;
   }
 
@@ -391,8 +393,18 @@
     }
   }
 
-  /* 画面が低いときは、さらに詰める */
-  @media (max-height: 680px){
+  /* とても細い画面（320px 前後）でも一行に収める */
+  @media (max-width: 359px){
+    .page{ padding-left: 16px; padding-right: 16px; }
+    .link{ gap: 9px; padding-left: 9px; padding-right: 10px; }
+    .link__icon{ width: 38px; height: 38px; }
+    .link__title{ font-size: 13px; }
+    .link__sub{ font-size: 10.2px; }
+    .badge{ font-size: 8.2px; padding-left: 5px; padding-right: 5px; }
+    .link__arrow svg{ width: 13px; height: 13px; }
+  }
+
+  /* 画面が低いときは、さらに詰める */  @media (max-height: 680px){
     .page{ padding-top: 18px; }
     .avatar{ width: 66px; height: 66px; }
     .title{ margin-top: 10px; font-size: 21px; }
